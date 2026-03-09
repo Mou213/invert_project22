@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useState } from "react"
-import { useOutletContext } from "react-router-dom"
 import { Activity, Server, Users, Clock, AlertTriangle, ShieldAlert } from "lucide-react"
 
 type Me = {

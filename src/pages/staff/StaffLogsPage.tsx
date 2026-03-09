@@ -41,11 +41,6 @@ export default function StaffLogsPage() {
 
   useEffect(() => { fetchLogs() }, [API_BASE])
 
-  const actionTypes = useMemo(() => {
-    const types = new Set(logs.map(l => l.action?.split("_")[0]).filter(Boolean))
-    return Array.from(types)
-  }, [logs])
-
   const filtered = useMemo(() => {
     return logs.filter(l => {
       if (typeFilter !== "all" && !l.action?.toLowerCase().includes(typeFilter)) return false

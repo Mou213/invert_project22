@@ -26,7 +26,6 @@ export default function Header() {
   const [my, setMy] = useState(0)
   const [hover, setHover] = useState(false)
   const menuRef = useRef<HTMLDivElement | null>(null)
-  const navRef = useRef<HTMLDivElement | null>(null)
   
   const devRef = useRef<HTMLDivElement | null>(null)
   const navigate = useNavigate()

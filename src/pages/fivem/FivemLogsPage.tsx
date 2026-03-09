@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react"
-import { ScrollText, Search, Activity, Power, UserMinus, UserPlus, Trash2 } from "lucide-react"
+import { Search, Activity, Power, UserMinus, UserPlus, Trash2 } from "lucide-react"
 
 export default function FivemLogsPage() {
   const [logs, setLogs] = useState<any[]>([])

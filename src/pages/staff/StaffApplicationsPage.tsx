@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react"
 import {
   Search, CheckCircle, XCircle, Clock, MessageCircle,
   User, Calendar, FileText, ChevronDown, RefreshCw,
-  Filter, SlidersHorizontal, Hash
+  Filter, Hash
 } from "lucide-react"
 import { FORMS } from "../applicationformpage"
 

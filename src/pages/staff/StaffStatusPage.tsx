@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react"
 import {
   Activity, AlertTriangle, CheckCircle, Clock, Info,
-  Globe, Zap, ShieldAlert, Save, X, Circle
+  Globe, ShieldAlert, Save, Circle
 } from "lucide-react"
 
 const PAGES = [

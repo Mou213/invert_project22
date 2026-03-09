@@ -22,7 +22,6 @@ type MyApplication = {
 export default function TrustscorePage() {
   const [me, setMe] = useState<Me>(null)
   const [apps, setApps] = useState<MyApplication[]>([])
-  const [loading, setLoading] = useState(false)
   
   const API_BASE = useMemo(() => {
     const raw = import.meta.env.VITE_API_BASE_URL
@@ -50,7 +49,6 @@ export default function TrustscorePage() {
   useEffect(() => {
     let cancelled = false
     if (!me) return
-    setLoading(true)
     ;(async () => {
       try {
         const r = await fetch(`${API_BASE}/api/my-applications`, { credentials: "include" })
@@ -59,8 +57,6 @@ export default function TrustscorePage() {
         const items = Array.isArray(j?.items) ? j.items : []
         if (!cancelled) setApps(items)
       } catch { void 0
-      } finally {
-        if (!cancelled) setLoading(false)
       }
     })()
     return () => { cancelled = true }

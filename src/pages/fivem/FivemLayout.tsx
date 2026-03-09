@@ -1,4 +1,4 @@
-import { NavLink, Outlet, useLocation } from "react-router-dom"
+import { NavLink, Outlet } from "react-router-dom"
 import Header from "../../components/header"
 import { 
   LayoutDashboard, 
@@ -6,13 +6,11 @@ import {
   ScrollText, 
   Coins, 
   Ban, 
-  Server, 
-  Settings,
+  Server,
   ChevronRight
 } from "lucide-react"
 
 export default function FivemLayout() {
-  const location = useLocation()
   
   return (
     <>

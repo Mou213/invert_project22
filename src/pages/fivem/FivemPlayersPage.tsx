@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react"
-import { Search, User, Trash2, Ban, Shield, Gift, MessageCircle } from "lucide-react"
+import { Search, User, Trash2, MessageCircle } from "lucide-react"
 
 export default function FivemPlayersPage() {
   const [players, setPlayers] = useState<any[]>([])

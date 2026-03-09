@@ -323,7 +323,7 @@ export default function AboutPage() {
                       
                       return { label: r.name, class: cls }
                     })
-                    .sort((a: any, b: any) => (a.label.toLowerCase().includes("manager") ? -1 : 1))
+                    .sort((a: any) => (a.label.toLowerCase().includes("manager") ? -1 : 1))
 
                   if (!tags.find((t: any) => t.label.toLowerCase().includes("manager"))) {
                     tags.unshift({ label: "Manager", class: "manager" })

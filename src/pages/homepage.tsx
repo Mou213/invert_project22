@@ -1,4 +1,4 @@
-import { ExternalLink, Shield, Users, Zap, BookOpen, ChevronRight, Activity } from "lucide-react"
+import { ExternalLink, Shield, Users, Zap, BookOpen, ChevronRight } from "lucide-react"
 import { useEffect, useMemo, useRef, useState } from "react"
 import Header from "../components/header"
 import Footer from "../components/footer"
