@@ -1,0 +1,362 @@
+{
+  "ruleSets": [
+    {
+      "id": "ingame",
+      "title": "Ingame Regler",
+      "subtitle": "Konkrete regler som gælder i alle scenarier.",
+      "icon": "Zap",
+      "sections": [
+        {
+          "title": "Generelt ingame",
+          "lead": "Læs disse nøje. Overtrædelser kan føre til advarsler, suspendering eller udelukkelse.",
+          "items": [
+            {
+              "id": "IG.01",
+              "text": "Brug din sunde fornuft. Alle regler tolkes med fokus på RP-kvalitet og realisme"
+            },
+            {
+              "id": "IG.02",
+              "text": "Respektér andre spillere og karakterer. Ingen personlig chikane eller nedsættende sprog."
+            },
+            {
+              "id": "IG.03",
+              "text": "OOC i voice er ikke tilladt. Hold dig til universet; brug /ooc eller support ved behov."
+            },
+            {
+              "id": "IG.04",
+              "text": "META er forbudt. Brug ikke viden fra streams, optagelser, Discord mm. i RP."
+            },
+            {
+              "id": "IG.05",
+              "text": "RDM er ikke tilladt. Vold kræver opbygning, motiv, proportioner og modspil."
+            },
+            {
+              "id": "IG.06",
+              "text": "VDM er ikke tilladt. Køretøjer må ikke bruges som våben, medmindre det er realistisk og opbygget."
+            },
+            {
+              "id": "IG.07",
+              "text": "FearRP/Value of Life: Handl som om dit liv betyder alt i truede situationer."
+            },
+            {
+              "id": "IG.08",
+              "text": "Powergaming/FailRP: Undgå handlinger som ikke kan RP'es videre på eller ødelægger troværdighed."
+            },
+            {
+              "id": "IG.09",
+              "text": "NLR: Efter død glemmes hændelsen; du returnerer ikke til scenen for at fortsætte konflikten."
+            },
+            {
+              "id": "IG.10",
+              "text": "Gidsler: Maks 100.000 DKK for første gidsel, 50.000 DKK pr. ekstra. Ingen urealistiske krav."
+            },
+            {
+              "id": "IG.11",
+              "text": "Safe zones: Hospital, politistation og offentlige nødfaciliteter er fredede områder."
+            },
+            {
+              "id": "IG.12",
+              "text": "Kidnapning og røveri kræver tydeligt motiv og opbygning, samt realistisk risikovurdering."
+            },
+            {
+              "id": "IG.13",
+              "text": "Kommunikation: Brug radiosystemer og telefoner troværdigt. Ingen \"telepati\" eller skjult OOC-styring."
+            },
+            {
+              "id": "IG.14",
+              "text": "Køretøjer: Kør ansvarligt. Ingen urealistiske stunt, bunny-hop eller bevidst totalskade uden RP."
+            },
+            {
+              "id": "IG.15",
+              "text": "Job- og fraktionsviden må ikke misbruges til urealistiske fordele eller kriminelle exploits."
+            },
+            {
+              "id": "IG.16",
+              "text": "Support: Stop scenen ved alvorlige fejl, marker OOC og søg hjælp. Fortsæt ikke konflikten."
+            },
+            {
+              "id": "IG.17",
+              "text": "Optagelser kan bruges i support, men aldrig som META i RP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "principper",
+      "title": "Kerneprincipper",
+      "subtitle": "Det fundament som al RP på serveren bygger på.",
+      "icon": "Scale",
+      "intro": [
+        "Vi prioriterer konsekvent, realistisk og respektfuld roleplay. Reglerne er et værktøj til at løfte RP — ikke en erstatning for dømmekraft.",
+        "Alle handlinger skal kunne fortsættes i RP. Beslutninger vurderes på opbygning, modspil og troværdighed, ikke på hvem der \"vinder\".",
+        "Support bruges til at løse det, RP ikke kan. Sigt efter at løse mest muligt i spillet og eskaler kun når nødvendigt."
+      ],
+      "callouts": [
+        {
+          "title": "Konsekvens",
+          "text": "Handlinger har følger. Spil dem ud i stedet for at undgå dem."
+        },
+        {
+          "title": "Realistisk RP",
+          "text": "Gør kun det, som giver mening for din karakter og situationen."
+        },
+        {
+          "title": "Respekt",
+          "text": "Alle spillere skal have plads til at spille deres historie."
+        },
+        {
+          "title": "Sund fornuft",
+          "text": "Hvis du er i tvivl, så spil sikkert og lad RP være i fokus."
+        }
+      ],
+      "sections": [
+        {
+          "title": "Forventninger",
+          "items": [
+            {
+              "id": "P.1",
+              "text": "Spil for historien — ikke for gevinsten."
+            },
+            {
+              "id": "P.2",
+              "text": "Løs små konflikter i RP før du går i support."
+            },
+            {
+              "id": "P.3",
+              "text": "Tag ansvar for dine valg og deres realistiske konsekvenser."
+            },
+            {
+              "id": "P.4",
+              "text": "Kvalitet frem for kaos. Byg op, skab spænding og giv modspil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "generelt",
+      "title": "Generelle Regler",
+      "subtitle": "Gælder alle spillere uanset rolle, job eller fraktion.",
+      "icon": "FileText",
+      "callouts": [
+        {
+          "title": "Alder & Whitelist",
+          "text": "Du kan blive bedt om at bevise alder. Manglende dokumentation kan fjerne whitelist."
+        },
+        {
+          "title": "Tredjepart & snyd",
+          "text": "Enhver fordelgivende modifikation medfører udelukkelse."
+        }
+      ],
+      "sections": [
+        {
+          "title": "Generelt",
+          "items": [
+            {
+              "id": "G.01",
+              "text": "0-tolerance for mobning, hadefuld retorik og personlig chikane."
+            },
+            {
+              "id": "G.02",
+              "text": "Rapportér bugs og exploits. Udnyttelse medfører udelukkelse."
+            },
+            {
+              "id": "G.03",
+              "text": "Hold dig opdateret på regler. Uvidenhed er ikke et argument."
+            },
+            {
+              "id": "G.04",
+              "text": "AFK over 15 minutter er ikke tilladt."
+            },
+            {
+              "id": "G.05",
+              "text": "Mikrofon og klar stemme er påkrævet ved interaktion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roleplay",
+      "title": "Roleplay",
+      "subtitle": "Rammesæt for OOC, META, NLR, RDM/VDM, FearRP m.m.",
+      "icon": "Users",
+      "sections": [
+        {
+          "title": "RP-rammer",
+          "items": [
+            {
+              "id": "RP.01",
+              "text": "OOC i spillet er forbudt. Hold kommunikation i universet."
+            },
+            {
+              "id": "RP.02",
+              "text": "META: Brug ikke viden fra streams, Discord eller optagelser i RP."
+            },
+            {
+              "id": "RP.03",
+              "text": "NLR: Efter død glemmes forløbet og du vender ikke tilbage til scenen."
+            },
+            {
+              "id": "RP.04",
+              "text": "RDM: Vold kræver opbygning, motiv og proportionelt modspil."
+            },
+            {
+              "id": "RP.05",
+              "text": "VDM: Køretøjer er ikke våben. Brug dem realistisk og sikkert."
+            },
+            {
+              "id": "RP.06",
+              "text": "FearRP/Value of Life: Frygt for livet gælder i truede situationer."
+            },
+            {
+              "id": "RP.07",
+              "text": "Powergaming: Undgå handlinger som ikke kan RP'es videre på."
+            },
+            {
+              "id": "RP.08",
+              "text": "FailRP: Beslutninger som saboterer realistisk RP sanktioneres."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kriminalitet",
+      "title": "Kriminalitet",
+      "subtitle": "Røveri, kidnapning, gidsler, safe zones og proportioner.",
+      "icon": "Gavel",
+      "sections": [
+        {
+          "title": "Regler for kriminalitet",
+          "items": [
+            {
+              "id": "K.01",
+              "text": "Røveri kræver opbygning og motiv. Ingen lommetømning uden RP-baggrund."
+            },
+            {
+              "id": "K.02",
+              "text": "Kidnapning må kun ske med tydelig årsag og realistisk risiko-vurdering."
+            },
+            {
+              "id": "K.03",
+              "text": "Gidsel-krav: Maks 100.000 DKK for første gidsel, 50.000 DKK pr. ekstra."
+            },
+            {
+              "id": "K.04",
+              "text": "Hospital og politistation er safe zones. Ingen overgreb eller jagt her."
+            },
+            {
+              "id": "K.05",
+              "text": "VDM/RDM gælder fuldt ud, også under flugt og jagter."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heist",
+      "title": "Heists",
+      "subtitle": "Personkrav, våbenkrav og rammer for forhandling.",
+      "icon": "Car",
+      "sections": [
+        {
+          "title": "Heist-krav",
+          "items": [
+            {
+              "id": "H.01",
+              "text": "Tank: 2–4 personer. Store stik-/slagvåben kræves."
+            },
+            {
+              "id": "H.02",
+              "text": "Fleeca: 4–6 personer. Mindst 2 pistoler med."
+            },
+            {
+              "id": "H.03",
+              "text": "Paleto: 5–7 personer. Mindst 4 pistoler med."
+            },
+            {
+              "id": "H.04",
+              "text": "Maze: 7–9 personer. Alle med skydevåben."
+            },
+            {
+              "id": "H.05",
+              "text": "Nationalbanken: 8–10 personer. Alle med skydevåben."
+            },
+            {
+              "id": "H.06",
+              "text": "Gidsel-krav: Maks 100.000 DKK for første, 50.000 DKK pr. ekstra."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "firma",
+      "title": "Firma",
+      "subtitle": "Regler for ejerskab, drift og ansvar.",
+      "icon": "Briefcase",
+      "sections": [
+        {
+          "title": "Firma",
+          "items": [
+            {
+              "id": "F.01",
+              "text": "Ban over 30 dage kan medføre tab af ejerskab."
+            },
+            {
+              "id": "F.02",
+              "text": "Ændringer i ejerskab/struktur skal godkendes af ansvarlige."
+            },
+            {
+              "id": "F.03",
+              "text": "Jobviden må ikke misbruges kriminelt."
+            },
+            {
+              "id": "F.04",
+              "text": "Ansøgning og medarbejderliste skal holdes opdateret."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bande",
+      "title": "Bande",
+      "subtitle": "Medlemskab, zoner, alliancer og krigsrammer.",
+      "icon": "Shield",
+      "sections": [
+        {
+          "title": "Bande",
+          "items": [
+            {
+              "id": "B.01",
+              "text": "Ban over 30 dage kan medføre tab af ledelse."
+            },
+            {
+              "id": "B.02",
+              "text": "Maks 20 medlemmer. Maks 10 pushere (tæller ikke i 20)."
+            },
+            {
+              "id": "B.03",
+              "text": "Pushere deltager ikke i bandekrige og strategiske RP-aktiviteter."
+            },
+            {
+              "id": "B.04",
+              "text": "Alliancer må ikke gøre fraktioner uovervindelige."
+            },
+            {
+              "id": "B.05",
+              "text": "Territorier kræver zoner. Offentlige faciliteter ejes ikke af bander."
+            },
+            {
+              "id": "B.06",
+              "text": "Krigsregler aftales i support og kalds ingame før forhandling."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
