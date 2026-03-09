@@ -8,8 +8,7 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "api": "node server/index.js",
-    "vercel-build": "npm run build"
+    "api": "node server/index.js"
   },
   "dependencies": {
     "cloudflared": "^0.7.1",
